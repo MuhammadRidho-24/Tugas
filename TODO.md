@@ -1,0 +1,4 @@
+- [x] Add import for useState from 'react' in src/App.jsx
+- [x] Correct import path for Ney2 to './assets/image/neymar2.jpg'
+- [x] Correct import path for Ney3 to './assets/image/neymar3.jpg'
+- [x] Run development server to test the fixes

@@ -1,0 +1,29 @@
+import BrodyImg from "./assets/image/Brody.jpg";
+import JokowiImg from "./assets/image/jokowi ling colector.jpg";
+import PakwowoImg from "./assets/image/pakwowo.jpg";
+
+function Gambar(props) {
+  return (
+    <>
+      <h1>
+        <img src={props.name} alt="" style={{ width: '200px', height: '200px', objectFit: 'cover' }} />
+      </h1>
+    </>
+  );
+}
+
+function App() {
+  //Component parent
+  return (
+    <>
+      <h3>belajar</h3>
+      <Gambar name={BrodyImg} />
+      <Gambar name={JokowiImg} />
+      <Gambar name={PakwowoImg} />
+    </>
+  );
+}
+
+v
+
+export default App;
